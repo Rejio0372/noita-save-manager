@@ -1,0 +1,6 @@
+backups/
+reports/
+tools/*.dll
+*.log
+.DS_Store
+Thumbs.db
